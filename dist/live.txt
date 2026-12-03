@@ -442,6 +442,7 @@ iptv-org 中国大陆_黑龙江 (1080p),http://223.110.245.161/ott.js.chinamobil
 iptv-org 中国大陆_黑龙江 (1080p),http://183.207.248.71/gitv/live1/G_HEILONGJIANG/G_HEILONGJIANG
 iptv-org 中国大陆_黑龙江卫 (1080p),http://183.207.248.71/cntv/live1/HD-2500k-1080P-heilongjiangstv/HD-2500k-1080P-heilongjiangstv
 iptv-org 中国大陆_Yanbian Cinese Comprehensive Channel [Not 24/7],https://srs.iybtv.cn/video/YBTV11/index.m3u8
+iptv-org 中国大陆_CND Film Discovery Channel,http://38.75.136.137:98/gslb/dsdqpub/fxzl.m3u8?auth=testpub
 iptv-org 香港_Asian Drama (1080p),http://103.172.187.30:12000/stream/mytv/null-11/master.m3u8
 iptv-org 香港_Bloomberg TV Asia (720p),https://bloomberg.com/media-manifest/streams/asia.m3u8
 iptv-org 香港_Bloomberg TV Asia Live Event (720p),https://bloomberg.com/media-manifest/streams/asia-event.m3u8
@@ -473,8 +474,7 @@ iptv-org 台湾_CTi Variety (中天綜合台) (720p),http://23.237.10.66:16372
 iptv-org 台湾_CTS (HUA-CHI CTS) (1080p),rtmp://59.124.75.138:1935/sat/tv111
 iptv-org 台湾_CTS News (華視新聞資訊) [Geo-blocked],http://seb.sason.top/sc/hsxw_fhd.m3u8
 iptv-org 台湾_DaAi1 (大愛1) (720p),https://pulltv1.wanfudaluye.com/live/tv1.m3u8
-iptv-org 台湾_DaAi 2 (1080p),http://nmk.ioapk.com:5050/4gtv-live106/index.m3u8
-iptv-org 台湾_DaAi 2 (1080p),https://pulltv2.wanfudaluye.com/live/tv2.m3u8
+iptv-org 台湾_DaAi2 (大愛2) (720p),https://pulltv2.wanfudaluye.com/live/tv2.m3u8
 iptv-org 台湾_Dali TV (大立電視台) (720p),http://www.dalitv.com.tw:4568/live/dali/index.m3u8
 iptv-org 台湾_Discovery Asia Taiwan (1080p),http://125.227.210.55:1004/VideoInput/play.ts
 iptv-org 台湾_EBC Financial News (東森財經新聞台) (1080p) [Not 24/7],http://seb.sason.top/sc/dscjxw_fhd.m3u8
@@ -513,7 +513,6 @@ iptv-org 台湾_GOOD TV CH47 牧者頻道 (720p) [Not 24/7],https://live.streami
 iptv-org 台湾_GOOD TV CH49 禱告頻道 (720p) [Not 24/7],https://live.streamingfast.net/osmflivech49.m3u8
 iptv-org 台湾_GOOD TV CH50 國際講員 中文發音 (720p) [Not 24/7],https://live.streamingfast.net/osmflivech50.m3u8
 iptv-org 台湾_Indigenous TV (720p),http://streamipcf.akamaized.net/live/_definst_/smil:liveabr.smil/playlist.m3u8
-iptv-org 台湾_MOMO TV (1080p),http://nmk.ioapk.com:5050/4gtv-live107/index.m3u8
 iptv-org 台湾_PTS 3,http://111.59.139.85:11888/tsfile/live/1222_1.m3u8?key=txiptv
 iptv-org 台湾_SET News (三立新聞) (1080p) [Geo-blocked],http://seb.sason.top/sc/sllive_fhd.m3u8
 iptv-org 台湾_SJTV,http://111.59.139.85:11888/tsfile/live/1220_1.m3u8?key=txiptv

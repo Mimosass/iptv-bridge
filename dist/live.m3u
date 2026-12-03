@@ -887,6 +887,8 @@ http://183.207.248.71/gitv/live1/G_HEILONGJIANG/G_HEILONGJIANG
 http://183.207.248.71/cntv/live1/HD-2500k-1080P-heilongjiangstv/HD-2500k-1080P-heilongjiangstv
 #EXTINF:-1 tvg-name="Yanbian Cinese Comprehensive Channel [Not 24/7]" group-title="iptv-org 中国大陆",Yanbian Cinese Comprehensive Channel [Not 24/7]
 https://srs.iybtv.cn/video/YBTV11/index.m3u8
+#EXTINF:-1 tvg-name="CND Film Discovery Channel" group-title="iptv-org 中国大陆",CND Film Discovery Channel
+http://38.75.136.137:98/gslb/dsdqpub/fxzl.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="Asian Drama (1080p)" group-title="iptv-org 香港",Asian Drama (1080p)
 http://103.172.187.30:12000/stream/mytv/null-11/master.m3u8
 #EXTINF:-1 tvg-name="Bloomberg TV Asia (720p)" group-title="iptv-org 香港",Bloomberg TV Asia (720p)
@@ -949,9 +951,7 @@ rtmp://59.124.75.138:1935/sat/tv111
 http://seb.sason.top/sc/hsxw_fhd.m3u8
 #EXTINF:-1 tvg-name="DaAi1 (大愛1) (720p)" group-title="iptv-org 台湾",DaAi1 (大愛1) (720p)
 https://pulltv1.wanfudaluye.com/live/tv1.m3u8
-#EXTINF:-1 tvg-name="DaAi 2 (1080p)" group-title="iptv-org 台湾",DaAi 2 (1080p)
-http://nmk.ioapk.com:5050/4gtv-live106/index.m3u8
-#EXTINF:-1 tvg-name="DaAi 2 (1080p)" group-title="iptv-org 台湾",DaAi 2 (1080p)
+#EXTINF:-1 tvg-name="DaAi2 (大愛2) (720p)" group-title="iptv-org 台湾",DaAi2 (大愛2) (720p)
 https://pulltv2.wanfudaluye.com/live/tv2.m3u8
 #EXTINF:-1 tvg-name="Dali TV (大立電視台) (720p)" group-title="iptv-org 台湾",Dali TV (大立電視台) (720p)
 http://www.dalitv.com.tw:4568/live/dali/index.m3u8
@@ -1029,8 +1029,6 @@ https://live.streamingfast.net/osmflivech49.m3u8
 https://live.streamingfast.net/osmflivech50.m3u8
 #EXTINF:-1 tvg-name="Indigenous TV (720p)" group-title="iptv-org 台湾",Indigenous TV (720p)
 http://streamipcf.akamaized.net/live/_definst_/smil:liveabr.smil/playlist.m3u8
-#EXTINF:-1 tvg-name="MOMO TV (1080p)" group-title="iptv-org 台湾",MOMO TV (1080p)
-http://nmk.ioapk.com:5050/4gtv-live107/index.m3u8
 #EXTINF:-1 tvg-name="PTS 3" group-title="iptv-org 台湾",PTS 3
 http://111.59.139.85:11888/tsfile/live/1222_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-name="SET News (三立新聞) (1080p) [Geo-blocked]" group-title="iptv-org 台湾",SET News (三立新聞) (1080p) [Geo-blocked]
