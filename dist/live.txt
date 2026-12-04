@@ -43,6 +43,7 @@ iptv-org 中国大陆_CGTN Documentary (1080p),https://amg00405-rakutentv-cgtndo
 iptv-org 中国大陆_CGTN Documentary (1080p),https://hlspackager.akamaized.net/live/DB/CGTN_DOCUMENTARY/HLS/CGTN_DOCUMENTARY.m3u8
 iptv-org 中国大陆_CGTN Spanish (720p),http://45.165.82.19/test/index.m3u8
 iptv-org 中国大陆_CGTN Spanish (720p),http://45.186.106.147:8880/play/a06f/index.m3u8
+iptv-org 中国大陆_CGTN Spanish (720p),https://cdnbarinas.tvzamora.com/cgtn/index.m3u8
 iptv-org 中国大陆_Chaozhou Public Channel,http://113.64.146.48:1688/hls/4/index.m3u8
 iptv-org 中国大陆_Chifeng Comprehensive News Chanel,http://play1-qk.nmtv.cn/live/1735546697341033.m3u8
 iptv-org 中国大陆_Chuxiong News Channel [Not 24/7],http://hwapi.yntv.net/ew265l/848y54.m3u8
@@ -443,6 +444,7 @@ iptv-org 中国大陆_黑龙江 (1080p),http://183.207.248.71/gitv/live1/G_HEILO
 iptv-org 中国大陆_黑龙江卫 (1080p),http://183.207.248.71/cntv/live1/HD-2500k-1080P-heilongjiangstv/HD-2500k-1080P-heilongjiangstv
 iptv-org 中国大陆_Yanbian Cinese Comprehensive Channel [Not 24/7],https://srs.iybtv.cn/video/YBTV11/index.m3u8
 iptv-org 中国大陆_CND Film Discovery Channel,http://38.75.136.137:98/gslb/dsdqpub/fxzl.m3u8?auth=testpub
+iptv-org 中国大陆_CCTV-4 America (576p),https://cdnbarinas.tvzamora.com/cctv/index.m3u8
 iptv-org 香港_Asian Drama (1080p),http://103.172.187.30:12000/stream/mytv/null-11/master.m3u8
 iptv-org 香港_Bloomberg TV Asia (720p),https://bloomberg.com/media-manifest/streams/asia.m3u8
 iptv-org 香港_Bloomberg TV Asia Live Event (720p),https://bloomberg.com/media-manifest/streams/asia-event.m3u8
