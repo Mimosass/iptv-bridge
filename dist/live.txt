@@ -445,6 +445,7 @@ iptv-org 中国大陆_黑龙江卫 (1080p),http://183.207.248.71/cntv/live1/HD-2
 iptv-org 中国大陆_Yanbian Cinese Comprehensive Channel [Not 24/7],https://srs.iybtv.cn/video/YBTV11/index.m3u8
 iptv-org 中国大陆_CND Film Discovery Channel,http://38.75.136.137:98/gslb/dsdqpub/fxzl.m3u8?auth=testpub
 iptv-org 中国大陆_CCTV-4 America (576p),https://cdnbarinas.tvzamora.com/cctv/index.m3u8
+iptv-org 中国大陆_Xinjiang TV 5,http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
 iptv-org 香港_Asian Drama (1080p),http://103.172.187.30:12000/stream/mytv/null-11/master.m3u8
 iptv-org 香港_Bloomberg TV Asia (720p),https://bloomberg.com/media-manifest/streams/asia.m3u8
 iptv-org 香港_Bloomberg TV Asia Live Event (720p),https://bloomberg.com/media-manifest/streams/asia-event.m3u8

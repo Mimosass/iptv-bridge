@@ -893,6 +893,8 @@ https://srs.iybtv.cn/video/YBTV11/index.m3u8
 http://38.75.136.137:98/gslb/dsdqpub/fxzl.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="CCTV-4 America (576p)" group-title="iptv-org 中国大陆",CCTV-4 America (576p)
 https://cdnbarinas.tvzamora.com/cctv/index.m3u8
+#EXTINF:-1 tvg-name="Xinjiang TV 5" group-title="iptv-org 中国大陆",Xinjiang TV 5
+http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="Asian Drama (1080p)" group-title="iptv-org 香港",Asian Drama (1080p)
 http://103.172.187.30:12000/stream/mytv/null-11/master.m3u8
 #EXTINF:-1 tvg-name="Bloomberg TV Asia (720p)" group-title="iptv-org 香港",Bloomberg TV Asia (720p)
