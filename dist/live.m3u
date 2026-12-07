@@ -895,6 +895,12 @@ http://38.75.136.137:98/gslb/dsdqpub/fxzl.m3u8?auth=testpub
 https://cdnbarinas.tvzamora.com/cctv/index.m3u8
 #EXTINF:-1 tvg-name="Xinjiang TV 5" group-title="iptv-org 中国大陆",Xinjiang TV 5
 http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="Xiamen Star TV China" group-title="iptv-org 中国大陆",Xiamen Star TV China
+http://ip1.xiaomidadi.cn:8004/pull/7PXtTuHrH6KsOblC/hls.m3u8
+#EXTINF:-1 tvg-name="Fujian Children's Channel" group-title="iptv-org 中国大陆",Fujian Children's Channel
+http://ip1.xiaomidadi.cn:8004/pull/gxKimx73f16rgA4w/hls.m3u8
+#EXTINF:-1 tvg-name="Fujian Straits TV" group-title="iptv-org 中国大陆",Fujian Straits TV
+http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8
 #EXTINF:-1 tvg-name="Asian Drama (1080p)" group-title="iptv-org 香港",Asian Drama (1080p)
 http://103.172.187.30:12000/stream/mytv/null-11/master.m3u8
 #EXTINF:-1 tvg-name="Bloomberg TV Asia (720p)" group-title="iptv-org 香港",Bloomberg TV Asia (720p)
@@ -929,8 +935,6 @@ https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
 https://rthklive1-lh.akamaihd.net/i/rthk31_1@167495/master.m3u8
 #EXTINF:-1 tvg-name="RTHK TV 32 (港台電視32) (1080p) [Geo-blocked]" group-title="iptv-org 香港",RTHK TV 32 (港台電視32) (1080p) [Geo-blocked]
 https://rthktv32-live.akamaized.net/hls/live/2036819/RTHKTV32/master.m3u8
-#EXTINF:-1 tvg-name="RTHK TV 32 (港台電視32) (1080p) [Geo-blocked]" group-title="iptv-org 香港",RTHK TV 32 (港台電視32) (1080p) [Geo-blocked]
-https://rthklive2-lh.akamaihd.net/i/rthk32_1@168450/master.m3u8
 #EXTINF:-1 tvg-name="RTHK TV 33 (港台電視33) (1080p) [Geo-blocked]" group-title="iptv-org 香港",RTHK TV 33 (港台電視33) (1080p) [Geo-blocked]
 https://rthktv33-live.akamaized.net/hls/live/2101641/RTHKTV33/master.m3u8
 #EXTINF:-1 tvg-name="RTHK TV 34 (港台電視34) (1080p) [Geo-blocked]" group-title="iptv-org 香港",RTHK TV 34 (港台電視34) (1080p) [Geo-blocked]
@@ -1043,8 +1047,6 @@ http://seb.sason.top/sc/sllive_fhd.m3u8
 http://111.59.139.85:11888/tsfile/live/1220_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-name="Taiwan Indigenous TV (720p)" group-title="iptv-org 台湾",Taiwan Indigenous TV (720p)
 https://streamipcfapp.akamaized.net/live/_definst_/live_720/key_b1500.m3u8
-#EXTINF:-1 tvg-name="Taiwan Plus TV (1080p)" group-title="iptv-org 台湾",Taiwan Plus TV (1080p)
-https://bcovlive-a.akamaihd.net/rce33d845cb9e42dfa302c7ac345f7858/ap-northeast-1/6282251407001/playlist.m3u8
 #EXTINF:-1 tvg-name="TVBS Asia (1080p)" group-title="iptv-org 台湾",TVBS Asia (1080p)
 http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
 #EXTINF:-1 tvg-name="TVBS News (TVBS新聞台) [Geo-blocked]" group-title="iptv-org 台湾",TVBS News (TVBS新聞台) [Geo-blocked]
