@@ -2,17 +2,6 @@
 
 把散落在各处的上游订阅，聚合成 **SenPlayer 能直接订阅的一个地址**，并随上游自动更新。
 
----
-
-## 先说结论：你给的那三个链接，SenPlayer 用不了
-
-```
-https://raw.githubusercontent.com/cysk003/XPTV/refs/heads/main/VOD/AV.json
-https://raw.githubusercontent.com/fangkuia/XPTV/refs/heads/main/VOD/XPTV.json
-https://raw.githubusercontent.com/xiaobaitulele/xptv/refs/heads/main/main/all_direct.json
-```
-
-抓下来看，三个文件的结构完全一样，都是 TVBox 的点播站配置：
 
 ```json
 {
