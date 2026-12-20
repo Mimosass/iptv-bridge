@@ -451,6 +451,7 @@ iptv-org 中国大陆_Fujian Children's Channel,http://ip1.xiaomidadi.cn:8004/pu
 iptv-org 中国大陆_Fujian Straits TV,http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8
 iptv-org 中国大陆_CETV-3,http://38.75.136.137:98/gslb/dsdqpub/cetv3.m3u8?auth=testpub
 iptv-org 中国大陆_Hunan Entertainment Channel,http://192.151.150.154/live/hnyl.m3u8
+iptv-org 中国大陆_Guizhou TV (2160p),https://gc6b9g2jvpee.gzstv.com/live/20261203zbtest_4K.m3u8
 iptv-org 香港_Asian Drama (1080p),http://103.172.187.30:12000/stream/mytv/null-11/master.m3u8
 iptv-org 香港_Bloomberg TV Asia (720p),https://bloomberg.com/media-manifest/streams/asia.m3u8
 iptv-org 香港_Bloomberg TV Asia Live Event (720p),https://bloomberg.com/media-manifest/streams/asia-event.m3u8
