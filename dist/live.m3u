@@ -91,8 +91,6 @@ https://hlspackager.akamaized.net/live/DB/CGTN_DOCUMENTARY/HLS/CGTN_DOCUMENTARY.
 http://45.165.82.19/test/index.m3u8
 #EXTINF:-1 tvg-name="CGTN Spanish (720p)" group-title="iptv-org 中国大陆",CGTN Spanish (720p)
 http://45.186.106.147:8880/play/a06f/index.m3u8
-#EXTINF:-1 tvg-name="CGTN Spanish (720p)" group-title="iptv-org 中国大陆",CGTN Spanish (720p)
-https://cdnbarinas.tvzamora.com/cgtn/index.m3u8
 #EXTINF:-1 tvg-name="Chaozhou Public Channel" group-title="iptv-org 中国大陆",Chaozhou Public Channel
 http://113.64.146.48:1688/hls/4/index.m3u8
 #EXTINF:-1 tvg-name="Chifeng Comprehensive News Chanel" group-title="iptv-org 中国大陆",Chifeng Comprehensive News Chanel
@@ -891,8 +889,6 @@ http://183.207.248.71/cntv/live1/HD-2500k-1080P-heilongjiangstv/HD-2500k-1080P-h
 https://srs.iybtv.cn/video/YBTV11/index.m3u8
 #EXTINF:-1 tvg-name="CND Film Discovery Channel" group-title="iptv-org 中国大陆",CND Film Discovery Channel
 http://38.75.136.137:98/gslb/dsdqpub/fxzl.m3u8?auth=testpub
-#EXTINF:-1 tvg-name="CCTV-4 America (576p)" group-title="iptv-org 中国大陆",CCTV-4 America (576p)
-https://cdnbarinas.tvzamora.com/cctv/index.m3u8
 #EXTINF:-1 tvg-name="Xinjiang TV 5" group-title="iptv-org 中国大陆",Xinjiang TV 5
 http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="Xiamen Star TV China" group-title="iptv-org 中国大陆",Xiamen Star TV China
