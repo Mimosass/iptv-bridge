@@ -1,6 +1,6 @@
 # 订阅聚合报告
 
-生成时间：2026-12-24 21:57:56 (UTC+8)
+生成时间：2026-12-25 06:59:02 (UTC+8)
 
 ## SenPlayer 订阅地址
 
@@ -20,15 +20,15 @@ https://cdn.jsdelivr.net/gh/<你的用户名>/<仓库名>@<分支>/dist/live.m3u
 
 ## 本次直播源统计
 
-- 上游原始条目：729
-- 去重后频道：555
-- 输出播放线路：655
+- 上游原始条目：744
+- 去重后频道：569
+- 输出播放线路：670
 
 | 上游源 | 状态 | 抓到条目 |
 | --- | --- | --- |
 | iptv-org 中国大陆 | ✅ | 528 |
-| iptv-org 香港 | ✅ | 25 |
-| iptv-org 台湾 | ✅ | 53 |
+| iptv-org 香港 | ✅ | 33 |
+| iptv-org 台湾 | ✅ | 60 |
 | 范明明 Global | ❌ 抓取失败 https://live.fanmingming.com/tv/m3u/global.m3u：HTTP Err | 0 |
 | YanG 集合源 | ✅ | 123 |
 
@@ -37,11 +37,11 @@ https://cdn.jsdelivr.net/gh/<你的用户名>/<仓库名>@<分支>/dist/live.m3u
 | 分组 | 频道数 |
 | --- | --- |
 | iptv-org 中国大陆 | 359 |
+| iptv-org 台湾 | 60 |
 | •游戏「赛事」 | 54 |
-| iptv-org 台湾 | 53 |
 | •咪咕「移动」 | 42 |
+| iptv-org 香港 | 27 |
 | •影视「轮播」 | 27 |
-| iptv-org 香港 | 20 |
 
 ## TVBox 点播源（SenPlayer 不可用）
 

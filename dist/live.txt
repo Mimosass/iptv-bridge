@@ -476,7 +476,15 @@ iptv-org 香港_RTHK TV 35 (港台電視35) (1080p) [Geo-blocked],https://rthktv
 iptv-org 香港_RTHK TV 36 (港台電視36) (1080p) [Geo-blocked],https://rthktv36-live.akamaized.net/hls/live/2112176/RTHKTV36/master.m3u8
 iptv-org 香港_Thrill (540p),https://cdn10jtedge.indihometv.com/atm/DASH/thrill/manifest.mpd
 iptv-org 香港_ViuTV (1080i),http://php.jdshipin.com/TVOD/iptv.php?id=viutv
+iptv-org 香港_ViuTV (1080i),http://70.39.201.210/gatt/?id=gat%3A%3Aviutv
 iptv-org 香港_耀才財經台 (576p),http://202.69.67.66:443/webcast/bshdlive-pc/playlist.m3u8
+iptv-org 香港_ViuTVsix,http://70.39.201.210/gatt/?id=gat%3A%3Aviutv6
+iptv-org 香港_HOY 76,http://70.39.201.210/gatt/?id=gat%3A%3Ahoy76
+iptv-org 香港_HOY 77,http://70.39.201.210/gatt/?id=gat%3A%3Ahoy77
+iptv-org 香港_HOY 78,http://70.39.201.210/gatt/?id=gat%3A%3Ahoy78
+iptv-org 香港_now Baogu Movies,http://70.39.201.210/gatt/?id=gat%3A%3Anow-baogu-y
+iptv-org 香港_now Baogu Superstars,http://70.39.201.210/gatt/?id=gat%3A%3Anow-superstars-y
+iptv-org 香港_now Chinese Drama Channel,http://70.39.201.210/gatt/?id=gat%3A%3Anow-chinese-drama
 iptv-org 台湾_Beautiful Life TV (720p),https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8
 iptv-org 台湾_CGNTV Chinese (1080p),https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN.m3u8
 iptv-org 台湾_CTi Variety (中天綜合台) (720p),http://23.237.10.66:16372
@@ -530,6 +538,13 @@ iptv-org 台湾_TVBS Asia (1080p),http://38.64.72.148/hls/modn/list/4005/playlis
 iptv-org 台湾_TVBS News (TVBS新聞台) [Geo-blocked],http://seb.sason.top/sc/tvbsxw_fhd.m3u8
 iptv-org 台湾_台视 (720p),http://162.19.247.76:22222/live/taishi/index.m3u8
 iptv-org 台湾_唯心電視 (480p),https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8
+iptv-org 台湾_EBC Movie,http://70.39.201.210/gatt/?id=gat%3A%3Aebc-movie
+iptv-org 台湾_EBC Variety,http://70.39.201.210/gatt/?id=gat%3A%3Aebc-metro
+iptv-org 台湾_CTi Entertainment,http://70.39.201.210/gatt/?id=gat%3A%3Acti-yule
+iptv-org 台湾_Videoland Sports,http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-sport
+iptv-org 台湾_Videoland Drama,http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-drama
+iptv-org 台湾_Videoland Max TV,http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-yule
+iptv-org 台湾_Videoland Movie,http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-movie
 •咪咕「移动」_睛彩广场舞「移动」,http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011523&livemode=1&stbId=YanG-1989
 •咪咕「移动」_睛彩青少「移动」,http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011525&livemode=1&stbId=YanG-1989
 •咪咕「移动」_睛彩竞技「移动」,http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011528&livemode=1&stbId=YanG-1989
